@@ -1,4 +1,6 @@
-add_executable(chess_tests core/version_test.cpp)
+add_executable(chess_tests core/version_test.cpp core/position_test.cpp)
+
+target_include_directories(chess_tests PRIVATE ${CMAKE_CURRENT_SOURCE_DIR})
 
 target_link_libraries(chess_tests PRIVATE chess_core GTest::gtest_main)
 

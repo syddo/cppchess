@@ -1,4 +1,4 @@
-add_library(chess_core STATIC version.cpp)
+add_library(chess_core STATIC version.cpp position.cpp)
 
 target_include_directories(chess_core PUBLIC ${CMAKE_CURRENT_SOURCE_DIR})
 
